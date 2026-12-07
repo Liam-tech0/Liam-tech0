@@ -26,7 +26,7 @@
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/git/FF6A00" width="40" height="40" alt="Git" /><br/><sub>Git</sub></td>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/ollama/FF6A00" width="40" height="40" alt="Ollama" /><br/><sub>Ollama</sub></td>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/n8n/FF6A00" width="40" height="40" alt="n8n" /><br/><sub>n8n</sub></td>
-    <td align="center" width="110"><img src="https://cdn.simpleicons.org/java/FF6A00" width="40" height="40" alt="Java" /><br/><sub>Java</sub></td>
+    <td align="center" width="110"><b style="color:#FF6A00;font-size:20px;line-height:40px">Java</b><br/><sub>&nbsp;</sub></td>
   </tr>
   <tr>
     <td align="center" width="110"><img src="https://cdn.simpleicons.org/javascript/FF6A00" width="40" height="40" alt="JavaScript" /><br/><sub>JavaScript</sub></td>
